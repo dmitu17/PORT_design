@@ -1,0 +1,58 @@
+[
+  {
+    "id": "dtc-ui",
+    "title": "DTC UI",
+    "year": "2026",
+    "category": "UI / UX",
+    "coverImage": "https://cdn.myportfolio.com/2b062fa1-dbc5-478f-8339-a1f5f18bcd6a/c089199c-58a4-483f-bf83-f0a0a0cecb48_car_16x9.png?h=796c4b87c4f560519e0f7cc190cd0d8e",
+    "gallery": [
+      "file:///C:/Users/Admin/.gemini/antigravity/brain/tempmediaStorage/media__1784713353758.png"
+    ],
+    "description": "DTC Bus Locator is a mobile-first UX concept designed to improve the daily commuting experience for Delhi Transport Corporation (DTC) bus users. The project focuses on solving common pain points such as unpredictable bus timings, overcrowding, lack of real-time information, inefficient ticketing, and safety concerns.",
+    "caseStudy": "### Research & Painpoints\nI conducted interviews to understand how users perceive bus travel. Findings included buses not adhering to schedules, inconsistent arrival times, overcrowding causing discomfort, and safety concerns. There were also disruptions due to inadequate security, inefficient ticketing, and buses in poor condition.\n\n### Persona\n**Radha Sharma**, 32, Security Guard at Factory. Her goals include a reliable, timely bus service with a more comfortable commuting experience. Her pain points revolve around delays, overcrowding, and feeling unsafe while traveling at night.\n\n### Ideation (How Might We?)\n- HMW incorporate a ticketing process more user friendly for daily commuters?\n- HMW address the emergency situations inside the bus?\n- HMW provide real time updates in bus timings instead of schedules?\n\n### Solution & High Fidelity\nThe final app features a seamless flow allowing users to log in, search for a bus, track the bus in real-time, book a ticket, and provide feedback. Wireframes and high-fidelity screens were developed to ensure a clean, accessible interface."
+  },
+  {
+    "id": "dwellr-1",
+    "title": "Dwellr",
+    "year": "2026",
+    "category": "UI / UX",
+    "coverImage": "https://cdn.myportfolio.com/2b062fa1-dbc5-478f-8339-a1f5f18bcd6a/f54d9dc2-2216-437f-99c9-901e7fc46f67_car_16x9.png?h=65190bdee624069c8f2a7052dda1ac20",
+    "gallery": [],
+    "description": "Dwellr is a premium hospitality platform offering thoughtfully designed luxury stays that blend the comfort of home with hotel-style services. Dwellr emphasizes fully managed stays, smart amenities, and hassle-free booking for both short and extended visits.",
+    "caseStudy": "### Objectives\nCreate a premium and trustworthy first impression. Simplify the hotel discovery and booking experience.\n\n### Designed for the Modern Dwellr\nDwellr creates calm spaces within the rhythm of the city, blending comfort, productivity, and thoughtful hospitality. A place where work flows, rest comes naturally, and every guest feels at home.\n\n### Spaces Designed for Rest, Work, and Comfort\n- **Deluxe Studio**: A cozy studio designed for peaceful stays with soft lighting, warm interiors, and essential amenities.\n- **Premium Studio**: A spacious studio with a dedicated workspace, perfect for professionals balancing work and rest.\n- **Superior Studio**: An elevated stay experience with enhanced comfort, larger interiors, and curated design details.\n\n### Amenities\nEverything you need for a seamless stay: High-Speed Wi-Fi, Dining & Cafe Options, 24/7 Assistance, Parking Space, Work-Friendly Spaces, Housekeeping Services, Meeting Rooms, and Room Services.\n\n### Location\nStay close to everything that matters. Easy access to major business districts, surrounded by cafes and restaurants, and well-connected to public transport."
+  },
+  {
+    "id": "tax-ring-website",
+    "title": "Taxring website",
+    "year": "2026",
+    "category": "UI / UX",
+    "coverImage": "https://cdn.myportfolio.com/2b062fa1-dbc5-478f-8339-a1f5f18bcd6a/71931b3b-8123-4d16-b302-887094b28d1d_car_16x9.png?h=2bebfc28f233793da2ec53b3a265c6c0",
+    "gallery": [
+      "file:///C:/Users/Admin/.gemini/antigravity/brain/tempmediaStorage/media__1784713353758.png"
+    ],
+    "description": "TaxRing is an online tax filing platform that helps individuals and businesses file Income Tax Returns (ITR), GST, and other taxation services with expert assistance.",
+    "caseStudy": "### Objective\nThe objective of this project was to redesign the TaxRing website into a modern, user-centric platform that simplifies the tax filing experience. The focus was on creating an intuitive information architecture, improving navigation, guiding users through step-by-step filing workflows, and building trust through transparent pricing, expert assistance, and credibility indicators.\n\n### Goal\nThe goal was to increase usability, encourage user engagement, and improve conversion rates while making tax filing accessible for both individuals and businesses.\n\n### Key Features\n- **Assisted Tax Filing Portal**: For individuals & corporates.\n- **5 Steps to File Your GST**: Easy login, select income sources, fill the form, select tax regime, and submit E-file.\n- **Services Offered**: Files Tax Returns with Assistance, Tax Notices Assistance, Personal E-CA, GST Registrations, GST Returns & Notices, Digital Signature.\n- **Transparent Pricing**: Clear breakdown of Basic, Hire a Personal E-CA, and GST Follow ups plans."
+  },
+  {
+    "id": "irctc-redesigning-app",
+    "title": "IRCTC Redesigning App",
+    "year": "2023",
+    "category": "UI / UX",
+    "coverImage": "https://cdn.myportfolio.com/2b062fa1-dbc5-478f-8339-a1f5f18bcd6a/8c631810-f09a-4ddf-a81e-5f7238c8fab4_car_16x9.png?h=5a9c7a7b7087513acc9cbbfbb94a5642",
+    "gallery": [
+      "file:///C:/Users/Admin/.gemini/antigravity/brain/tempmediaStorage/media__1784713353758.png"
+    ],
+    "description": "IRCTC Rail Connect is the official mobile app of the Indian Railway Catering and Tourism Corporation (IRCTC). This case study explores how I approached redesigning the mobile app and its booking flow.",
+    "caseStudy": "### Why Redesign?\nUsers often report difficulty in navigating the app, accessing information related to booked ticket status, and a lack of features & bugs which eventually lead to app uninstallation. Current design issues include a lack of visual hierarchy, inconsistent design, heavy motor loads, logging out errors, and booking status not being visible.\n\n### Design Process & Heuristic Evaluation\nUsing the Double Diamond Process (Discover, Define, Design, Deliver), I evaluated the app based on 10 UX heuristics. Multiple violations were found regarding Flexibility and efficiency of use, Error prevention, User control and freedom, Help and documentation, and Aesthetic and minimalist design.\n\n### User Survey & Competitive Analysis\nSurveyed students and professionals to understand their pain points. Researched competitors like Paytm and ixigo to see how they handle train bookings and provide better user experiences.\n\n### Defining App Style\n- **Simplify**: Minimal design prioritizes simplicity, making it easy for users of all ages to understand and navigate.\n- **Ease of Use**: A minimal design style makes it easier for users to find what they are looking for without being distracted.\n- **Aesthetically Pleasing**: A minimal design style can be aesthetically pleasing and looks better on small screens.\n- **User Focus**: Minimal design focuses on the user and their needs.\n- **Modern Look**: Appeals to users of all ages.\n\nThe final high-fidelity wireframes introduce a modern, clean interface using blue as the primary color with a monochromatic color scheme, significantly improving the booking flow, passenger details entry, and payment process."
+  },
+  {
+    "id": "e-learning-web-page",
+    "title": "E- Learning web Page",
+    "year": "2022",
+    "category": "UI / UX",
+    "coverImage": "https://cdn.myportfolio.com/2b062fa1-dbc5-478f-8339-a1f5f18bcd6a/4cc329ae-0d22-4efd-a313-382ee9a1bf92_car_16x9.png?h=28848c7163a58af7ac4562e656eaa532",
+    "gallery": [],
+    "description": "",
+    "caseStudy": ""
+  }
+]
